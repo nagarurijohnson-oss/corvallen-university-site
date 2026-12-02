@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nagarurijohnson-oss.github.io/corvallen-university-site/sitemap.xml
